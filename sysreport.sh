@@ -22,7 +22,7 @@ list_regular_users() {
 
 generate_report() {
     {
-        echo "=== BÁO CÁO HỆ THỐNG LINUX ==="
+        echo "=== BÁO CÁO TỔNG QUAN HỆ THỐNG LINUX ==="
         echo "Thời điểm tạo báo cáo: $(date '+%Y-%m-%d %H:%M:%S')"
         echo "Tên máy (Hostname): $(hostname)"
         echo "Phiên bản Kernel: $(uname -r)"
