@@ -1,6 +1,6 @@
 # SysReport
 
-Công cụ CLI thu thập thông tin hệ thống, tiến trình và kết nối mạng trên Linux.
+Công cụ dòng lệnh quản trị, giám sát tài nguyên phần cứng và kết nối mạng trên Linux.
 
 ## Cài đặt
 
