@@ -1,11 +1,11 @@
 # SysReport
 
-Công cụ dòng lệnh mã nguồn mở thu thập thông tin hệ thống Linux và xuất ra báo cáo chi tiết.
+Công cụ CLI thu thập thông tin hệ thống, tiến trình và kết nối mạng trên Linux.
 
 ## Cài đặt
 
 ```bash
-git clone [https://github.com/](https://github.com/)<username>/sysreport-2400157.git
+git clone [https://github.com/](https://github.com/)vanhchill/sysreport-2400157.git
 cd sysreport-2400157
 chmod +x sysreport.sh
 ./sysreport.sh report_output.txt
@@ -23,7 +23,7 @@ Công cụ dòng lệnh mã nguồn mở thu thập thông tin hệ thống Linu
 ## Cài đặt
 
 ```bash
-git clone [https://github.com/](https://github.com/)<username>/sysreport-2400157.git
+git clone [https://github.com/](https://github.com/)vanhchill/sysreport-2400157.git
 cd sysreport-2400157
 chmod +x sysreport.sh
 ```
