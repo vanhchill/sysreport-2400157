@@ -44,6 +44,14 @@ generate_report() {
 
         echo "--- NGƯỜI DÙNG CÓ UID >= 1000 ---"
         list_regular_users
+        echo ""
+
+        echo "--- THÔNG TIN MẠNG ---"
+        echo "Địa chỉ IP các card mạng:"
+        ip -br addr
+        echo ""
+        echo "Các cổng đang lắng nghe:"
+        ss -tuln
     } > "$OUTPUT_FILE"
 }
 
