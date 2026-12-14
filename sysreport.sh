@@ -55,3 +55,4 @@ if [ "$DISK_USAGE" -gt 80 ]; then
 else
     echo "Ổ đĩa ổn định (${DISK_USAGE}%)"
 fi
+dong_code_bi_loi_cu_phap
